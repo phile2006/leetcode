@@ -1,5 +1,6 @@
 class Solution:
     def flipLights(self, n: int, presses: int) -> int:
+        n = min(n, 6)
         def b1(bulbs):
             lst = []
             for num in bulbs:
